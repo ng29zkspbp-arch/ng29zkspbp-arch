@@ -8,9 +8,3 @@ One longer-range part of what I'm working on is life on Mars: small, self-contai
 
 I'm on X as [@TacomaBryan](https://x.com/TacomaBryan).
 — Bryan
-
-
-
-
-
-
